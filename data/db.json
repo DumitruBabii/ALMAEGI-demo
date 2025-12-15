@@ -1,0 +1,204 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@almaegi.local",
+      "passwordHash": "$2b$10$urOiTJWF0fZY75E11iTyp.7cL8uKuIE18mzU4biI3ixmEvziu1ZEW",
+      "createdAt": "2025-12-15T07:46:18.329722Z"
+    }
+  ],
+  "settings": {
+    "themeDefault": "dark",
+    "company": {
+      "name": "ALMAEGI",
+      "tagline_it": "Marketing e Comunicazione",
+      "tagline_ru": "Маркетинг и коммуникации",
+      "address": "Chisinau, MD-2001, Republica Moldova",
+      "phone": "(+373) 799 50 779",
+      "email": "almaegi@yahoo.com",
+      "tagline_ro": "Marketing și Comunicare"
+    },
+    "socials": {
+      "facebook": "https://www.facebook.com/almaegi13",
+      "instagram": "https://www.instagram.com/almaegi/"
+    }
+  },
+  "sections": {
+    "hero": {
+      "it": {
+        "badge": "Dal 2014 — ponte tra Italia e Moldova",
+        "title": "Marketing & comunicazione per entrare e crescere nel mercato moldavo",
+        "lead": "ALMAEGI è la prima agenzia italiana di marketing e comunicazione operante nella Repubblica di Moldova. Aiutiamo aziende e istituzioni con strategie, campagne, eventi e progetti su misura."
+      },
+      "ru": {
+        "badge": "С 2014 года — мост между Италией и Молдовой",
+        "title": "Маркетинг и коммуникации для выхода и роста на рынке Молдовы",
+        "lead": "ALMAEGI — первое итальянское агентство маркетинга и коммуникаций, работающее в Республике Молдова. Помогаем компаниям и учреждениям: стратегия, кампании, события и проекты «под ключ»."
+      },
+      "ro": {
+        "badge": "Din 2014 — punte între Italia și Moldova",
+        "title": "Marketing și comunicare pentru a intra și a crește pe piața din Moldova",
+        "lead": "ALMAEGI este prima agenție italiană de marketing și comunicare activă în Republica Moldova. Ajutăm companii și instituții cu strategii, campanii, evenimente și proiecte personalizate."
+      }
+    },
+    "value": {
+      "it": {
+        "title": "Perché ALMAEGI",
+        "sub": "Ti accompagniamo nell’ingresso nel mercato moldavo con professionalità, serietà e una conoscenza aggiornata delle dinamiche locali."
+      },
+      "ru": {
+        "title": "Почему ALMAEGI",
+        "sub": "Помогаем войти на рынок Молдовы: профессионально, надёжно и с актуальным пониманием местных реалий."
+      },
+      "ro": {
+        "title": "De ce ALMAEGI",
+        "sub": "Te sprijinim să intri pe piața moldovenească cu profesionalism, seriozitate și o înțelegere actuală a dinamicii locale."
+      }
+    },
+    "services": {
+      "it": {
+        "title": "Servizi",
+        "sub": "Dalla comunicazione al turismo, dagli investimenti ai servizi pratici: scegli il pacchetto o chiedi un progetto su misura."
+      },
+      "ru": {
+        "title": "Услуги",
+        "sub": "От коммуникаций до туризма, от инвестиций до практических сервисов: выбирайте пакет или проект «под ключ»."
+      },
+      "ro": {
+        "title": "Servicii",
+        "sub": "De la comunicare la turism, de la investiții la servicii practice: alege un pachet sau cere un proiect personalizat."
+      }
+    },
+    "process": {
+      "it": {
+        "title": "Come lavoriamo",
+        "sub": "Un processo semplice e trasparente: dalla diagnosi alla consegna, con report e prossimi passi."
+      },
+      "ru": {
+        "title": "Как мы работаем",
+        "sub": "Просто и прозрачно: от диагностики до результата — с отчётами и следующими шагами."
+      },
+      "ro": {
+        "title": "Cum lucrăm",
+        "sub": "Un proces simplu și transparent: de la analiză la livrare, cu rapoarte și pașii următori."
+      }
+    },
+    "contact": {
+      "it": {
+        "title": "Contatti",
+        "sub": "Scrivici: ti rispondiamo con i prossimi step e una proposta chiara.",
+        "note": "Preferisci una call? Indica fascia oraria e lingua (IT/RU) nel messaggio."
+      },
+      "ru": {
+        "title": "Контакты",
+        "sub": "Напишите нам — ответим с планом следующих шагов.",
+        "note": "Хотите созвон? Укажите удобное время и язык (IT/RU) в сообщении."
+      },
+      "ro": {
+        "title": "Contacte",
+        "sub": "Scrie-ne — revenim cu pașii următori și o propunere clară.",
+        "note": "Preferi un apel? Indică intervalul orar și limba (IT/RU/RO) în mesaj."
+      }
+    }
+  },
+  "news": [
+    {
+      "id": 1,
+      "date": "2025-08-23",
+      "title": "34-a Convention Mondiale delle Camere di Commercio Italiane all’Estero",
+      "url": "/news/34-a-convention-mondiale-delle-camere-di-commercio-italiane-allestero",
+      "featured": true,
+      "slug": "34-a-convention-mondiale-delle-camere-di-commercio-italiane-allestero",
+      "externalUrl": "https://almaegi.com/34-a-convention-mondiale-delle-camere-di-commercio-italiane-allestero/",
+      "status": "published",
+      "excerpt": "",
+      "contentHtml": "<p>34-a Convention Mondiale delle Camere di Commercio Italiane all’Estero</p>",
+      "coverImage": "",
+      "tags": [],
+      "author": "ALMAEGI",
+      "seoTitle": "34-a Convention Mondiale delle Camere di Commercio Italiane all’Estero",
+      "seoDescription": "",
+      "createdAt": "2025-12-15T08:12:34.582901Z",
+      "updatedAt": "2025-12-15T08:12:34.582914Z"
+    },
+    {
+      "id": 2,
+      "date": "2024-06-12",
+      "title": "33 a Convention Mondiale delle Camere di Commercio Italiane all’Estero",
+      "url": "/news/33-a-convention-mondiale-delle-camere-di-commercio-italiane-allestero",
+      "featured": true,
+      "slug": "33-a-convention-mondiale-delle-camere-di-commercio-italiane-allestero",
+      "externalUrl": "https://almaegi.com/33-a-convention-mondiale-delle-camere-di-commercio-italiane-allestero/",
+      "status": "published",
+      "excerpt": "",
+      "contentHtml": "<p>33 a Convention Mondiale delle Camere di Commercio Italiane all’Estero</p>",
+      "coverImage": "",
+      "tags": [],
+      "author": "ALMAEGI",
+      "seoTitle": "33 a Convention Mondiale delle Camere di Commercio Italiane all’Estero",
+      "seoDescription": "",
+      "createdAt": "2025-12-15T08:12:34.582938Z",
+      "updatedAt": "2025-12-15T08:12:34.582940Z"
+    },
+    {
+      "id": 3,
+      "date": "2024-04-18",
+      "title": "La Repubblica di Moldova alla 56ma edizione del VINITALY",
+      "url": "/news/la-repubblica-di-moldova-alla-56ma-edizione-del-vinitaly",
+      "featured": false,
+      "slug": "la-repubblica-di-moldova-alla-56ma-edizione-del-vinitaly",
+      "externalUrl": "https://almaegi.com/2535-2/",
+      "status": "published",
+      "excerpt": "",
+      "contentHtml": "<p>La Repubblica di Moldova alla 56ma edizione del VINITALY</p>",
+      "coverImage": "",
+      "tags": [],
+      "author": "ALMAEGI",
+      "seoTitle": "La Repubblica di Moldova alla 56ma edizione del VINITALY",
+      "seoDescription": "",
+      "createdAt": "2025-12-15T08:12:34.582956Z",
+      "updatedAt": "2025-12-15T08:12:34.582958Z"
+    },
+    {
+      "id": 4,
+      "slug": "t",
+      "title": "Test news (works) — Редактор и страница новости",
+      "date": "2025-12-15",
+      "featured": true,
+      "status": "published",
+      "excerpt": "Эта тестовая новость добавлена, чтобы проверить загрузку страницы /news/t.",
+      "contentHtml": "<p><b>Готово!</b> Если ты видишь эту страницу — значит API и роуты работают правильно.</p><h2>Что проверить</h2><ul><li>Карточка на лендинге ведёт на /news/t</li><li>В админке можно редактировать и сохранять</li><li>Cover, теги, SEO</li></ul>",
+      "coverImage": "",
+      "tags": [
+        "test",
+        "cms"
+      ],
+      "author": "ALMAEGI",
+      "externalUrl": "",
+      "seoTitle": "Test news — ALMAEGI",
+      "seoDescription": "Проверка загрузки страницы новости и API /api/public/news/:slug",
+      "createdAt": "2025-12-15T09:09:54.668133Z",
+      "updatedAt": "2025-12-15T09:09:54.668133Z",
+      "url": "/news/t"
+    },
+    {
+      "id": 5,
+      "slug": "ddaadsadsas",
+      "title": "ddaadsadsas",
+      "date": "2025-11-03",
+      "featured": false,
+      "status": "published",
+      "excerpt": "1212131",
+      "contentHtml": "dasadsadsdasdasadssd<p></p>",
+      "coverImage": "/uploads/1765790554118-_OMU1rBX_400x400.jpg",
+      "tags": [],
+      "author": "ALMAEGI",
+      "externalUrl": "",
+      "seoTitle": "ddaadsadsas",
+      "seoDescription": "1212131",
+      "createdAt": "2025-12-15T09:22:39.895Z",
+      "updatedAt": "2025-12-15T09:22:39.895Z",
+      "url": "/news/ddaadsadsas"
+    }
+  ]
+}

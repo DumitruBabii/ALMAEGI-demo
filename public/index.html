@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="ALMAEGI — agenzia italiana di marketing e comunicazione operante nella Repubblica di Moldova." />
+  <meta name="theme-color" content="#0b5cff" />
+  <title>ALMAEGI — Marketing e Comunicazione</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="ALMAEGI — Home">
+          <img src="/assets/logo.png" alt="Almaegi logo" />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="#value" data-i18n="nav_value">Perché noi</a></li>
+            <li><a href="#services" data-i18n="nav_services">Servizi</a></li>
+            <li><a href="#process" data-i18n="nav_process">Come lavoriamo</a></li>
+            <li><a href="#news" data-i18n="nav_news">Notizie</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contatti</a></li>
+          </ul>
+        </nav>
+
+        <div class="actions">
+          <div class="lang" aria-label="Language">
+            <button id="langIT" aria-pressed="true">IT</button>
+            <button id="langRU" aria-pressed="false">RU</button>
+            <button id="langRO" aria-pressed="false">RO</button>
+          </div>
+
+          <button class="btn" id="themeToggle" title="Theme">🌓</button>
+          <a class="btn primary" href="#contact" data-i18n="nav_cta">Richiedi una consulenza</a>
+          <button class="btn menuBtn" id="openMenu" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-label="Menu">
+    <div class="sheet">
+      <div class="sheetTop">
+        <div class="brand" style="gap:10px">
+          <img src="/assets/logo.png" alt="Almaegi logo" style="width:140px" />
+        </div>
+        <button class="btn ghost" id="closeMenu" aria-label="Close menu">✕</button>
+      </div>
+      <a href="#value" data-drawer-link data-i18n="nav_value">Perché noi</a>
+      <a href="#services" data-drawer-link data-i18n="nav_services">Servizi</a>
+      <a href="#process" data-drawer-link data-i18n="nav_process">Come lavoriamo</a>
+      <a href="#news" data-drawer-link data-i18n="nav_news">Notizie</a>
+      <a href="#contact" data-drawer-link data-i18n="nav_contact">Contatti</a>
+      <div style="height:10px"></div>
+      <a class="btn primary" href="#contact" data-drawer-link style="display:inline-flex;width:100%" data-i18n="nav_cta">Richiedi una consulenza</a>
+      <div style="height:12px"></div>
+      <small style="color:rgba(255,255,255,.65)" data-i18n="drawer_hint">Suggerimento: premi <span class="kbd">Esc</span> per chiudere.</small>
+    </div>
+  </div>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="heroGrid">
+        <div>
+          <div class="pill"><span class="dot" aria-hidden="true"></span> <span id="heroBadge">Dal 2014 — ponte tra Italia e Moldova</span></div>
+          <h1 id="heroTitle">Marketing & comunicazione per entrare e crescere nel mercato moldavo</h1>
+          <p class="lead" id="heroLead">
+            ALMAEGI è la prima agenzia italiana di marketing e comunicazione operante nella Repubblica di Moldova.
+            Aiutiamo aziende e istituzioni con strategie, campagne, eventi e progetti su misura.
+          </p>
+
+          <div class="heroCtas">
+            <a class="btn primary" href="#contact" data-i18n="hero_cta_primary">Parla con noi</a>
+            <a class="btn" href="#services" data-i18n="hero_cta_secondary">Vedi i servizi</a>
+            <a class="btn ghost" id="callBtn" href="tel:+37379950779">📞 <span data-i18n="hero_call">Chiama</span></a>
+          </div>
+        </div>
+
+        <aside class="panel" aria-label="Key points">
+          <div class="panelInset">
+            <div class="kpis">
+              <div class="kpi">
+                <strong data-i18n="kpi_1_big">Prima agenzia IT in MD</strong>
+                <span data-i18n="kpi_1_small">Marketing & comunicazione italiana in Moldova</span>
+              </div>
+              <div class="kpi">
+                <strong data-i18n="kpi_2_big">Rete di partner</strong>
+                <span data-i18n="kpi_2_small">Collaboratori locali e internazionali</span>
+              </div>
+              <div class="kpi">
+                <strong data-i18n="kpi_3_big">Progetti su misura</strong>
+                <span data-i18n="kpi_3_small">Soluzioni personalizzate, end‑to‑end</span>
+              </div>
+              <div class="kpi">
+                <strong data-i18n="kpi_4_big">Focus business</strong>
+                <span data-i18n="kpi_4_small">Opportunità, investimenti, turismo</span>
+              </div>
+            </div>
+
+            <div class="pill" style="margin-top:14px">
+              <span class="dot"></span>
+              <span id="tagline">Marketing e Comunicazione</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="value">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2 id="valueTitle">Perché ALMAEGI</h2>
+            <p class="sub" id="valueSub">
+              Ti accompagniamo nell’ingresso nel mercato moldavo con professionalità, serietà e una conoscenza aggiornata delle dinamiche locali.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true">🌍</div>
+            <h3 data-i18n="v1_title">Ponte Italia ↔ Moldova</h3>
+            <p data-i18n="v1_body">Supportiamo aziende italiane nell’espansione, facilitando l’ingresso nel mercato locale e le opportunità di business.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon" aria-hidden="true">🧭</div>
+            <h3 data-i18n="v2_title">Strategia prima di tutto</h3>
+            <p data-i18n="v2_body">Ricerca di mercato, posizionamento e piano d’azione: niente “tentativi”, solo obiettivi chiari e misurabili.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon" aria-hidden="true">🤝</div>
+            <h3 data-i18n="v3_title">Rete e relazioni</h3>
+            <p data-i18n="v3_body">Relazioni con istituzioni e professionisti: una rete che accelera decisioni, contatti e collaborazione.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2 id="servicesTitle">Servizi</h2>
+            <p class="sub" id="servicesSub">
+              Dalla comunicazione al turismo, dagli investimenti ai servizi pratici: scegli il pacchetto o chiedi un progetto su misura.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <div class="icon" aria-hidden="true">📈</div>
+            <h3 data-i18n="s1_title">Marketing</h3>
+            <p data-i18n="s1_body">Strategia, ricerche di mercato e campagne di promozione mirate per crescita e brand awareness.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🗞️</div>
+            <h3 data-i18n="s2_title">Comunicazione & Media</h3>
+            <p data-i18n="s2_body">Media strategy, PR, conferenze stampa e contenuti per canali digitali e tradizionali.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🎨</div>
+            <h3 data-i18n="s3_title">Branding & Design</h3>
+            <p data-i18n="s3_body">Logo, identità visiva e materiali coerenti per presentarsi in modo professionale e riconoscibile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2 id="processTitle">Come lavoriamo</h2>
+            <p class="sub" id="processSub">Un processo semplice e trasparente: dalla diagnosi alla consegna, con report e prossimi passi.</p>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <strong><span class="n">1</span> <span data-i18n="p1_title">Call & obiettivi</span></strong>
+            <p data-i18n="p1_body">Capire contesto, target, vincoli, risultati attesi e tempistiche.</p>
+          </div>
+          <div class="step">
+            <strong><span class="n">2</span> <span data-i18n="p2_title">Ricerca & insight</span></strong>
+            <p data-i18n="p2_body">Analisi mercato, competitor e opportunità specifiche per Moldova.</p>
+          </div>
+          <div class="step">
+            <strong><span class="n">3</span> <span data-i18n="p3_title">Piano operativo</span></strong>
+            <p data-i18n="p3_body">Strategia, canali, messaggi, budget e KPI. Un documento chiaro e attuabile.</p>
+          </div>
+          <div class="step">
+            <strong><span class="n">4</span> <span data-i18n="p4_title">Esecuzione & report</span></strong>
+            <p data-i18n="p4_body">Implementazione, ottimizzazione continua e report periodici.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2 data-i18n="news_title">Notizie & attività</h2>
+            <p class="sub" data-i18n="news_sub">Gli ultimi aggiornamenti — gestibili dall’admin.</p>
+          </div>
+          <a class="btn" href="/admin" data-i18n="news_admin">Admin →</a>
+        </div>
+
+        <div class="news">
+          <div class="panel">
+            <div class="panelInset">
+              <h3 style="margin:0 0 8px;font-size:16px" data-i18n="news_pick">In evidenza</h3>
+              <p style="margin:0;color:var(--muted)" data-i18n="news_pick_body">Eventi, partnership e iniziative: credibilità e fiducia.</p>
+              <div style="height:12px"></div>
+              <div class="newsList" id="newsList">
+                <!-- filled by JS -->
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="min-height:auto">
+            <div class="icon" aria-hidden="true">🧠</div>
+            <h3 data-i18n="news_block_title">Idea per migliorare</h3>
+            <p data-i18n="news_block_body">
+              Porta le notizie “dentro” la landing: 3–5 card con immagini, data e CTA. Aumenta fiducia e conversione senza distrarre.
+            </p>
+            <div style="height:14px"></div>
+            <div class="pill"><span class="dot"></span> <span data-i18n="news_block_hint">Suggerimento: aggiungere anche loghi/partner e testimonianze.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2 id="contactTitle">Contatti</h2>
+            <p class="sub" id="contactSub">Scrivici: ti rispondiamo con i prossimi step e una proposta chiara.</p>
+          </div>
+        </div>
+
+        <div class="contactGrid">
+          <div class="panel">
+            <div class="panelInset">
+              <h3 style="margin:0 0 10px;font-size:16px" data-i18n="contact_direct">Contatto diretto</h3>
+              <p style="margin:0;color:var(--muted)">
+                <strong id="companyAddress">Chisinau, MD-2001, Republica Moldova</strong><br/>
+                <span data-i18n="contact_tel_label">Tel</span>: <a id="companyPhone" href="tel:+37379950779">(+373) 799 50 779</a><br/>
+                E‑mail: <a id="companyEmail" href="mailto:almaegi@yahoo.com">almaegi@yahoo.com</a>
+              </p>
+
+              <div style="height:12px"></div>
+
+              <div class="cards" style="grid-template-columns: 1fr 1fr; gap:10px">
+                <div class="card" style="min-height:auto;padding:14px">
+                  <div style="font-weight:900" data-i18n="contact_social">Social</div>
+                  <div class="links" style="margin-top:8px">
+                    <a class="btn" id="fbLink" href="#" target="_blank" rel="noreferrer">Facebook</a>
+                    <a class="btn" id="igLink" href="#" target="_blank" rel="noreferrer">Instagram</a>
+                  </div>
+                </div>
+                <div class="card" style="min-height:auto;padding:14px">
+                  <div style="font-weight:900" data-i18n="contact_hours">Orari</div>
+                  <div style="margin-top:8px;color:var(--muted);font-size:13px" data-i18n="contact_hours_body">
+                    Lun–Ven: 09:00–18:00<br/>Risposta entro 1–2 giorni lavorativi.
+                  </div>
+                </div>
+              </div>
+
+              <div style="height:10px"></div>
+              <div class="pill" id="contactNote">Preferisci una call? Indica fascia oraria e lingua (IT/RU) nel messaggio.</div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panelInset">
+              <h3 style="margin:0 0 10px;font-size:16px" data-i18n="form_title">Richiesta rapida</h3>
+              <form id="leadForm">
+                <label for="name" data-i18n="form_name">Nome</label>
+                <input id="name" name="name" autocomplete="name" required placeholder="Mario Rossi" />
+
+                <label for="email" data-i18n="form_email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required placeholder="mario@azienda.it" />
+
+                <label for="topic" data-i18n="form_topic">Di cosa hai bisogno?</label>
+                <input id="topic" name="topic" required placeholder="Entrare nel mercato moldavo / Campagna / Branding…" />
+
+                <label for="message" data-i18n="form_message">Messaggio</label>
+                <textarea id="message" name="message" placeholder="Raccontaci obiettivo, tempi, budget indicativo (se possibile)."></textarea>
+
+                <div style="height:12px"></div>
+                <button class="btn primary" type="submit" data-i18n="form_submit">Invia</button>
+                <div id="formHint" style="margin-top:10px;color:var(--muted);font-size:13px"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div class="footerRow">
+          <div>© <span id="year"></span> <span id="companyName">ALMAEGI</span></div>
+          <div class="links">
+            <a href="#services" data-i18n="footer_services">Servizi</a>
+            <a href="#contact" data-i18n="footer_contact">Contatti</a>
+            <a id="emailFooter" href="mailto:almaegi@yahoo.com">almaegi@yahoo.com</a>
+            <a href="/admin" class="btn">Admin</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

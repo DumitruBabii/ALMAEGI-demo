@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALMAEGI Admin</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="/" aria-label="Back to landing">
+          <img src="/assets/logo.png" alt="Almaegi logo" />
+        </a>
+        <div class="actions">
+          <button class="btn" id="themeToggle" title="Theme">🌓</button>
+          <button class="btn" id="logoutBtn" style="display:none">Выйти</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap adminShell">
+    <div class="panel" id="loginCard">
+      <div class="panelInset">
+        <h2 style="margin:0 0 8px">Вход в админ‑панель</h2>
+        <p class="sub">По умолчанию: <b>admin@almaegi.local</b> / <b>admin123</b>. Сразу поменяйте пароль.</p>
+        <div class="inputRow">
+          <div>
+            <label>Email</label>
+            <input id="loginEmail" type="email" value="admin@almaegi.local" />
+          </div>
+          <div>
+            <label>Пароль</label>
+            <input id="loginPass" type="password" value="admin123" />
+          </div>
+        </div>
+        <div style="height:12px"></div>
+        <button class="btn primary" id="loginBtn">Войти</button>
+        <div id="loginMsg" class="note" style="margin-top:10px"></div>
+      </div>
+    </div>
+
+    <div id="app" style="display:none">
+      <div class="adminGrid">
+        <aside class="sidebar">
+          <div style="font-weight:900;margin:6px 6px 10px">Разделы</div>
+          <a href="#news" data-route="news">News (новости)</a>
+          <a href="#sections" data-route="sections">Sections (тексты)</a>
+          <a href="#settings" data-route="settings">Settings (контакты/тема)</a>
+          <a href="#users" data-route="users">Users (пароли)</a>
+          <div class="hr"></div>
+          <a href="/" class="btn" style="width:100%;justify-content:center">← На лендинг</a>
+        </aside>
+
+        <section class="mainCard">
+          <!-- NEWS -->
+          <div class="view" id="view-news" style="display:none">
+            <h2 style="margin:0 0 8px">Новости</h2>
+            <p class="sub">CRUD: создать / редактировать / удалить. Показываются на лендинге.</p>
+            <div class="hr"></div>
+
+            <h3 style="margin:0 0 6px;font-size:16px">Создать / редактировать новость (современный редактор)</h3>
+            <p class="note">Возможности: черновики/публикация, авто‑slug, excerpt, теги, SEO, обложка (upload), WYSIWYG‑контент, предпросмотр страницы.</p>
+
+            <div class="inputRow">
+              <div>
+                <label>Заголовок</label>
+                <input id="newsTitle" placeholder="Название новости" />
+              </div>
+              <div>
+                <label>Дата (YYYY-MM-DD)</label>
+                <input id="newsDate" placeholder="2025-12-15" />
+              </div>
+            </div>
+
+            <div class="inputRow">
+              <div>
+                <label>Slug (URL)</label>
+                <input id="newsSlug" placeholder="auto" />
+              </div>
+              <div>
+                <label>Статус</label>
+                <select id="newsStatus" style="width:100%;padding:12px;border-radius:14px;border:1px solid rgba(0,0,0,.15)">
+                  <option value="published">published</option>
+                  <option value="draft">draft</option>
+                </select>
+              </div>
+            </div>
+
+            <label>Короткое описание (excerpt)</label>
+            <input id="newsExcerpt" placeholder="1–2 предложения для карточки и SEO" />
+
+            <div class="inputRow">
+              <div>
+                <label>Теги (через запятую)</label>
+                <input id="newsTags" placeholder="eventi, partnership, moldova" />
+              </div>
+              <div>
+                <label>Автор</label>
+                <input id="newsAuthor" placeholder="ALMAEGI" />
+              </div>
+            </div>
+
+            <div class="inputRow">
+              <div>
+                <label>SEO Title</label>
+                <input id="newsSeoTitle" placeholder="Если пусто — берём заголовок" />
+              </div>
+              <div>
+                <label>SEO Description</label>
+                <input id="newsSeoDesc" placeholder="Если пусто — берём excerpt" />
+              </div>
+            </div>
+
+            <div class="inputRow">
+              <div>
+                <label>External URL (если это репост/источник)</label>
+                <input id="newsExternalUrl" placeholder="https://..." />
+              </div>
+              <div>
+                <label>Обложка (cover)</label>
+                <div style="display:flex;gap:10px;align-items:center">
+                  <input id="newsCover" placeholder="/uploads/..." />
+                  <input id="newsCoverFile" type="file" accept="image/*" style="width:auto" />
+                </div>
+                <div class="note">Файл загрузится на сервер → появится путь /uploads/...</div>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:12px;align-items:center;margin-top:10px">
+              <label style="margin:0;display:flex;gap:10px;align-items:center">
+                <input type="checkbox" id="newsFeatured" style="width:auto" /> Featured
+              </label>
+              <button class="btn primary" id="newsCreateBtn">Создать</button>
+              <button class="btn" id="newsUpdateBtn" disabled>Сохранить изменения</button>
+              <button class="btn" id="newsResetBtn">Сброс</button>
+              <a class="btn" id="newsPreviewBtn" href="#" target="_blank" rel="noreferrer" style="display:none">Предпросмотр страницы</a>
+              <div id="newsMsg" class="note"></div>
+            </div>
+
+            <div class="hr"></div>
+
+            <h3 style="margin:0 0 10px;font-size:16px">Контент (WYSIWYG)</h3>
+            <div class="pill" style="gap:8px;flex-wrap:wrap">
+              <button class="btn" type="button" data-cmd="bold"><b>B</b></button>
+              <button class="btn" type="button" data-cmd="italic"><i>I</i></button>
+              <button class="btn" type="button" data-cmd="underline"><u>U</u></button>
+              <button class="btn" type="button" data-cmd="insertUnorderedList">• List</button>
+              <button class="btn" type="button" data-cmd="insertOrderedList">1. List</button>
+              <button class="btn" type="button" data-cmd="formatBlock" data-arg="h2">H2</button>
+              <button class="btn" type="button" data-cmd="formatBlock" data-arg="blockquote">Quote</button>
+              <button class="btn" type="button" id="newsLinkBtn" type="button">Link</button>
+              <button class="btn" type="button" id="newsImgBtn" type="button">Image URL</button>
+              <span class="pill" style="padding:6px 10px;font-size:12px">Auto‑save: каждые 10 сек</span>
+            </div>
+
+            <div id="newsEditor" contenteditable="true" style="margin-top:10px;min-height:220px;padding:14px;border-radius:18px;border:1px solid color-mix(in oklab, var(--line) 70%, transparent);background: color-mix(in oklab, var(--card) 85%, transparent)"></div>
+            <div class="note" id="newsStats" style="margin-top:8px"></div>
+
+            <div class="hr"></div>
+            <h3 style="margin:0 0 10px;font-size:16px">Список</h3>
+            <div style="overflow:auto">
+              <table class="table" id="newsTable">
+                <thead>
+                  <tr>
+                    <th>ID</th><th>Дата</th><th>Заголовок</th><th>Featured</th><th>Действия</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- SECTIONS -->
+          <div class="view" id="view-sections" style="display:none">
+            <h2 style="margin:0 0 8px">Тексты секций (IT/RU)</h2>
+            <p class="sub">Редактирование основных текстов лендинга. Сохраняется в JSON‑хранилище.</p>
+            <div class="hr"></div>
+
+            <div class="inputRow">
+              <div>
+                <label>Секция</label>
+                <select id="sectionKey" style="width:100%;padding:12px;border-radius:14px;border:1px solid rgba(0,0,0,.15)">
+                  <option value="hero">hero</option>
+                  <option value="value">value</option>
+                  <option value="services">services</option>
+                  <option value="process">process</option>
+                  <option value="contact">contact</option>
+                </select>
+              </div>
+              <div>
+                <label>Поле</label>
+                <select id="sectionField" style="width:100%;padding:12px;border-radius:14px;border:1px solid rgba(0,0,0,.15)">
+                  <option value="title">title</option>
+                  <option value="sub">sub</option>
+                  <option value="badge">badge</option>
+                  <option value="lead">lead</option>
+                  <option value="note">note</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="inputRow">
+              <div>
+                <label>IT</label>
+                <textarea id="sectionIT" placeholder="Testo in italiano"></textarea>
+              </div>
+              <div>
+                <label>RU</label>
+                <textarea id="sectionRU" placeholder="Текст на русском"></textarea>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:12px;align-items:center;margin-top:10px">
+              <button class="btn primary" id="sectionSaveBtn">Сохранить</button>
+              <button class="btn" id="sectionLoadBtn">Загрузить текущее</button>
+              <div id="sectionMsg" class="note"></div>
+            </div>
+          </div>
+
+          <!-- SETTINGS -->
+          <div class="view" id="view-settings" style="display:none">
+            <h2 style="margin:0 0 8px">Настройки</h2>
+            <p class="sub">Контакты/соцсети + дефолтная тема (light/dark).</p>
+            <div class="hr"></div>
+
+            <div class="inputRow">
+              <div>
+                <label>Название компании</label>
+                <input id="setName" placeholder="ALMAEGI" />
+              </div>
+              <div>
+                <label>Адрес</label>
+                <input id="setAddress" placeholder="Chisinau..." />
+              </div>
+            </div>
+
+            <div class="inputRow">
+              <div>
+                <label>Телефон</label>
+                <input id="setPhone" placeholder="(+373) ..." />
+              </div>
+              <div>
+                <label>Email</label>
+                <input id="setEmail" placeholder="almaegi@yahoo.com" />
+              </div>
+            </div>
+
+            <div class="inputRow">
+              <div>
+                <label>Facebook URL</label>
+                <input id="setFB" placeholder="https://facebook.com/..." />
+              </div>
+              <div>
+                <label>Instagram URL</label>
+                <input id="setIG" placeholder="https://instagram.com/..." />
+              </div>
+            </div>
+
+            <div class="inputRow">
+              <div>
+                <label>Tagline IT</label>
+                <input id="setTagIT" placeholder="Marketing e Comunicazione" />
+              </div>
+              <div>
+                <label>Tagline RU</label>
+                <input id="setTagRU" placeholder="Маркетинг и коммуникации" />
+              </div>
+            </div>
+
+            <label>Тема по умолчанию</label>
+            <select id="setTheme" style="width:100%;padding:12px;border-radius:14px;border:1px solid rgba(0,0,0,.15)">
+              <option value="dark">dark</option>
+              <option value="light">light</option>
+            </select>
+
+            <div style="display:flex;gap:12px;align-items:center;margin-top:10px">
+              <button class="btn primary" id="settingsSaveBtn">Сохранить</button>
+              <button class="btn" id="settingsLoadBtn">Загрузить</button>
+              <div id="settingsMsg" class="note"></div>
+            </div>
+          </div>
+
+          <!-- USERS -->
+          <div class="view" id="view-users" style="display:none">
+            <h2 style="margin:0 0 8px">Пользователи</h2>
+            <p class="sub">Смена пароля (и создание второго пользователя).</p>
+            <div class="hr"></div>
+
+            <h3 style="margin:0 0 6px;font-size:16px">Сменить пароль</h3>
+            <div class="inputRow">
+              <div>
+                <label>Старый пароль</label>
+                <input id="oldPass" type="password" />
+              </div>
+              <div>
+                <label>Новый пароль (>=6)</label>
+                <input id="newPass" type="password" />
+              </div>
+            </div>
+            <div style="display:flex;gap:12px;align-items:center;margin-top:10px">
+              <button class="btn primary" id="passBtn">Сменить</button>
+              <div id="passMsg" class="note"></div>
+            </div>
+
+            <div class="hr"></div>
+
+            <h3 style="margin:0 0 6px;font-size:16px">Добавить пользователя</h3>
+            <div class="inputRow">
+              <div>
+                <label>Email</label>
+                <input id="newUserEmail" type="email" placeholder="manager@almaegi.local" />
+              </div>
+              <div>
+                <label>Пароль</label>
+                <input id="newUserPass" type="password" placeholder="пароль" />
+              </div>
+            </div>
+            <div style="display:flex;gap:12px;align-items:center;margin-top:10px">
+              <button class="btn primary" id="userCreateBtn">Создать</button>
+              <div id="userMsg" class="note"></div>
+            </div>
+
+            <div class="hr"></div>
+            <h3 style="margin:0 0 10px;font-size:16px">Список пользователей</h3>
+            <div style="overflow:auto">
+              <table class="table" id="usersTable">
+                <thead>
+                  <tr><th>ID</th><th>Email</th><th>Created</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="/admin.js"></script>
+</body>
+</html>

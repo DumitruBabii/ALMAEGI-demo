@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>News — ALMAEGI</title>
+  <meta name="description" content="News ALMAEGI" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="/" aria-label="Back to home">
+          <img src="/assets/logo.png" alt="Almaegi logo" />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="/#news">Notizie</a></li>
+            <li><a href="/#services">Servizi</a></li>
+            <li><a href="/#contact">Contatti</a></li>
+          </ul>
+        </nav>
+
+        <div class="actions">
+          <button class="btn" id="themeToggle" title="Theme">🌓</button>
+          <a class="btn" href="/admin">Admin</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" style="padding: 26px 0 44px">
+    <article class="panel">
+      <div class="panelInset">
+        <div class="pill" style="justify-content:space-between;width:100%;gap:14px;flex-wrap:wrap">
+          <div style="display:flex;gap:10px;align-items:center">
+            <span class="dot"></span>
+            <span id="meta">—</span>
+          </div>
+          <div class="links" style="align-items:center">
+            <a class="btn" id="backBtn" href="/#news">← Back</a>
+            <a class="btn" id="sourceBtn" href="#" target="_blank" rel="noreferrer" style="display:none">Источник</a>
+            <a class="btn" id="editBtn" href="#" style="display:none">Редактировать</a>
+          </div>
+        </div>
+
+        <h1 id="title" style="margin-top:18px">Loading…</h1>
+        <p class="lead" id="excerpt" style="margin-top:10px"></p>
+
+        <div id="coverWrap" style="display:none;margin-top:14px">
+          <img id="cover" alt="" style="width:100%;border-radius:18px;border:1px solid color-mix(in oklab, var(--line) 70%, transparent)" />
+        </div>
+
+        <div class="hr"></div>
+        <div id="content" style="max-width: 78ch"></div>
+
+        <div class="hr"></div>
+        <div id="tags" class="links"></div>
+
+        <div class="note" id="previewNote" style="margin-top:10px;display:none">
+          Preview mode: visible only for logged-in admin.
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <script src="/news.js"></script>
+</body>
+</html>
